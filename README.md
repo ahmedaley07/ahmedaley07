@@ -9,9 +9,11 @@
   <a href="https://ahmed0ali.vercel.app/"><img src="assets/behance.png" alt="Behance" height="34"></a>
 </p>
 
-<img src="assets/divider.png" width="100%" height="1" alt="">
-
-<img src="assets/profile.webp" alt="Ahmed Ali" align="right" width="40%">
+<p>
+  <img src="assets/divider.png" width="100%" height="1" alt="">
+  <picture><source media="(min-width: 768px)" srcset="assets/blank.png"><img src="assets/profile.webp" alt="Ahmed Ali" width="100%"></picture>
+  <picture><source media="(max-width: 767px)" srcset="assets/blank.png"><img src="assets/profile.webp" alt="Ahmed Ali" align="right" width="40%"></picture>
+</p>
 
 <h3>Hey, I am Ahmed Ali</h3>
 
@@ -34,12 +36,16 @@
 <h3 align="center">Selected Projects</h3>
 
 <p align="center">
-  <img src="assets/project1.webp" alt="Foot Gear poster" width="32%">
-  <img src="assets/project2.webp" alt="Red car 3D render" width="32%">
-  <img src="assets/project3.webp" alt="The Next Chapter Of Time website" width="32%">
-</p>
-<p align="center">
-  <img src="assets/project4.webp" alt="Coffee billboard" width="32%">
-  <img src="assets/project5.webp" alt="Great Ideas website mockup" width="32%">
-  <img src="assets/project6.webp" alt="Leather bag 3D render" width="32%">
+  <picture><source media="(max-width: 767px)" srcset="assets/blank.png"><img src="assets/project1.webp" alt="Foot Gear poster" width="32%"></picture>
+  <picture><source media="(max-width: 767px)" srcset="assets/blank.png"><img src="assets/project2.webp" alt="Red car 3D render" width="32%"></picture>
+  <picture><source media="(max-width: 767px)" srcset="assets/blank.png"><img src="assets/project3.webp" alt="The Next Chapter Of Time website" width="32%"></picture>
+  <picture><source media="(max-width: 767px)" srcset="assets/blank.png"><img src="assets/project4.webp" alt="Coffee billboard" width="32%"></picture>
+  <picture><source media="(max-width: 767px)" srcset="assets/blank.png"><img src="assets/project5.webp" alt="Great Ideas website mockup" width="32%"></picture>
+  <picture><source media="(max-width: 767px)" srcset="assets/blank.png"><img src="assets/project6.webp" alt="Leather bag 3D render" width="32%"></picture>
+  <picture><source media="(min-width: 768px)" srcset="assets/blank.png"><img src="assets/project1.webp" alt="Foot Gear poster" width="100%"></picture>
+  <picture><source media="(min-width: 768px)" srcset="assets/blank.png"><img src="assets/project2.webp" alt="Red car 3D render" width="100%"></picture>
+  <picture><source media="(min-width: 768px)" srcset="assets/blank.png"><img src="assets/project3.webp" alt="The Next Chapter Of Time website" width="100%"></picture>
+  <picture><source media="(min-width: 768px)" srcset="assets/blank.png"><img src="assets/project4.webp" alt="Coffee billboard" width="100%"></picture>
+  <picture><source media="(min-width: 768px)" srcset="assets/blank.png"><img src="assets/project5.webp" alt="Great Ideas website mockup" width="100%"></picture>
+  <picture><source media="(min-width: 768px)" srcset="assets/blank.png"><img src="assets/project6.webp" alt="Leather bag 3D render" width="100%"></picture>
 </p>
