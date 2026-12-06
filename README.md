@@ -3,35 +3,16 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN"><img src="assets/linkedin.svg" alt="Linkedin" height="34"></a>&nbsp;
-  <a href="https://www.instagram.com/YOUR-INSTAGRAM"><img src="assets/instagram.svg" alt="Instagram" height="34"></a>&nbsp;
-  <a href="https://www.facebook.com/YOUR-FACEBOOK"><img src="assets/facebook.svg" alt="Facebook" height="34"></a>&nbsp;
-  <a href="https://www.behance.net/YOUR-BEHANCE"><img src="assets/behance.svg" alt="Behance" height="34"></a>
+  <a href="https://www.linkedin.com/in/ahmed-ali-14b6832b9"><img src="assets/linkedin.png" alt="Linkedin" height="34"></a>&nbsp;
+  <a href="https://www.instagram.com/ahmedaley07"><img src="assets/instagram.png" alt="Instagram" height="34"></a>&nbsp;
+  <a href="https://www.facebook.com/profile.php?id=100088535289069"><img src="assets/facebook.png" alt="Facebook" height="34"></a>&nbsp;
+  <a href="https://ahmed0ali.vercel.app/"><img src="assets/behance.png" alt="Behance" height="34"></a>
 </p>
 
-<hr>
-
-<img src="assets/profile.webp" alt="Ahmed Ali" align="right" width="42%">
-
-<h2>Hey, I am Ahmed Ali</h2>
-
-<p>I’m a versatile digital creator with strong skills in 3D modeling, graphic design, and web development. My main focus is on 3D design, and I use tools like Blender to create high-quality assets for games, animations, and product visualizations. From hard-surface modeling to stylized environments, I bring both creativity and precision to my work.</p>
-
-<p>I’m also experienced in graphic design, using Adobe Photoshop and Canva to design visuals for branding, social media, and marketing materials.</p>
-
-<p>
-  <img src="assets/skill-web.svg" alt="Web Development" height="32">
-  <img src="assets/skill-3d.svg" alt="3D Modelling" height="32">
-  <img src="assets/skill-graphic.svg" alt="Graphic Design" height="32">
-  <img src="assets/skill-product.svg" alt="Product Visualization" height="32">
-  <img src="assets/skill-uiux.svg" alt="UI/UX Design" height="32">
-</p>
-
-<br clear="right">
-
-<hr>
-
-<h2 align="center">Selected Projects</h2>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/about-light.png">
+  <img src="assets/about-dark.png" alt="Hey, I am Ahmed Ali. I'm a versatile digital creator with strong skills in 3D modeling, graphic design, and web development. Skills: Web Development, 3D Modelling, Graphic Design, Product Visualization, UI/UX Design. Selected Projects" width="100%">
+</picture>
 
 <p align="center">
   <img src="assets/project1.webp" alt="Foot Gear poster" width="32%">
