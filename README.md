@@ -9,10 +9,7 @@
   <a href="https://ahmed0ali.vercel.app/"><img src="assets/behance.png" alt="Behance" height="34"></a>
 </p>
 
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="assets/about-light.png">
-  <img src="assets/about-dark.png" alt="Hey, I am Ahmed Ali. I'm a versatile digital creator with strong skills in 3D modeling, graphic design, and web development. Skills: Web Development, 3D Modelling, Graphic Design, Product Visualization, UI/UX Design. Selected Projects" width="100%">
-</picture>
+<img src="assets/about.png" alt="Hey, I am Ahmed Ali. I'm a versatile digital creator with strong skills in 3D modeling, graphic design, and web development. Skills: Web Development, 3D Modelling, Graphic Design, Product Visualization, UI/UX Design. Selected Projects" width="100%">
 
 <p align="center">
   <img src="assets/project1.webp" alt="Foot Gear poster" width="32%">
