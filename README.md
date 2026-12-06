@@ -9,7 +9,29 @@
   <a href="https://ahmed0ali.vercel.app/"><img src="assets/behance.png" alt="Behance" height="34"></a>
 </p>
 
-<img src="assets/about.png" alt="Hey, I am Ahmed Ali. I'm a versatile digital creator with strong skills in 3D modeling, graphic design, and web development. Skills: Web Development, 3D Modelling, Graphic Design, Product Visualization, UI/UX Design. Selected Projects" width="100%">
+<img src="assets/divider.png" width="100%" height="1" alt="">
+
+<img src="assets/profile.webp" alt="Ahmed Ali" align="right" width="40%">
+
+<h3>Hey, I am Ahmed Ali</h3>
+
+<p>I'm a versatile digital creator with strong skills in 3D modeling, graphic design, and web development. My main focus is on 3D design, and I use tools like Blender to create high-quality assets for games, animations, and product visualizations. From hard-surface modeling to stylized environments, I bring both creativity and precision to my work.</p>
+
+<p>I'm also experienced in graphic design, using Adobe Photoshop and Canva to design visuals for branding, social media, and marketing materials.</p>
+
+<p>
+  <img src="assets/skill-web.png" alt="Web Development" height="30">
+  <img src="assets/skill-3d.png" alt="3D Modelling" height="30">
+  <img src="assets/skill-graphic.png" alt="Graphic Design" height="30">
+  <img src="assets/skill-product.png" alt="Product Visualization" height="30">
+  <img src="assets/skill-uiux.png" alt="UI/UX Design" height="30">
+</p>
+
+<br clear="right">
+
+<img src="assets/divider.png" width="100%" height="1" alt="">
+
+<h3 align="center">Selected Projects</h3>
 
 <p align="center">
   <img src="assets/project1.webp" alt="Foot Gear poster" width="32%">
